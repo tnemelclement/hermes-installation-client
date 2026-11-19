@@ -1,0 +1,55 @@
+Objet : Préparation de notre journée Hermes du [DATE]
+
+Bonjour [Prénom],
+
+Notre journée d'installation de Hermes est prévue le [DATE], de 9 h 00 à 17 h 30, [à vos bureaux / à distance].
+
+Pour qu'elle se passe bien, voici ce qu'il faut préparer d'ici le [DATE J-1]. Vous trouverez la liste détaillée en pièce jointe.
+
+1. Votre ordinateur
+
+Hermes sera installé sur [votre ordinateur fixe / votre ordinateur portable / un serveur]. Merci de vérifier :
+- sur Mac : un modèle à puce Apple (M1 ou plus récent) ;
+- sur Windows : Windows 10 ou 11 ;
+- au moins 10 Go d'espace libre ;
+- les mises à jour système faites la veille.
+
+2. Votre téléphone
+
+Installez l'application Telegram et créez un compte si vous n'en avez pas. C'est par Telegram que vous pourrez parler à Hermes depuis votre téléphone.
+
+3. Le modèle d'intelligence artificielle
+
+Hermes a besoin d'un fournisseur de modèle. Nous vous proposons [FOURNISSEUR]. Merci de créer le compte et d'ajouter un moyen de paiement avant la journée. Le coût dépend de l'usage. Nous en parlerons ensemble le matin.
+
+Ne nous envoyez jamais votre clé d'API ni vos mots de passe, ni par mail ni par message. Vous les saisirez vous-même le jour J.
+
+4. Vos accès
+
+Ayez sous la main vos identifiants pour : votre messagerie, votre agenda, votre espace de documents, votre logiciel de facturation ou de comptabilité, et le compte administrateur de l'ordinateur.
+
+5. Des exemples concrets
+
+Préparez 3 à 5 mails que vous recevez souvent, 1 ou 2 factures ou devis récents, et la liste des tâches répétitives qui vous prennent le plus de temps.
+
+[SI DISTANCIEL]
+6. La prise en main à distance
+
+Nous utiliserons Jump Desktop. Merci d'installer Jump Desktop Connect en suivant la fiche jointe, et d'ajouter notre accès avec le code suivant : [CONNECT CODE]. Vous accepterez chaque connexion vous-même, et vous pourrez l'arrêter à tout moment. Nous ferons un test ensemble le [DATE J-1] à [HEURE].
+[FIN SI DISTANCIEL]
+
+Le déroulé de la journée :
+- 9 h 00 : point sur votre activité et vos besoins
+- 11 h 00 : installation de Hermes et de Telegram
+- 12 h 30 : pause déjeuner (nous préparons vos automatisations)
+- 13 h 45 : configuration sur vos vrais cas
+- 15 h 35 : restitution et formation
+- 17 h 30 : fin
+
+Si vous traitez des données sensibles (santé, juridique, données bancaires de vos clients), dites-le nous avant la journée.
+
+Je vous appelle le [DATE J-1] pour un point de 15 minutes.
+
+Bonne journée,
+
+[Signature]
