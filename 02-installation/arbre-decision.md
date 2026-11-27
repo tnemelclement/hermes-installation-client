@@ -43,6 +43,8 @@ Point à vérifier avant la première intervention : si on installe uniquement l
 
 ## Ordre des fiches
 
+L'assistant `setup.sh` / `setup.ps1` suit cet ordre (voir `assistant-terminal.md`). Les fiches restent la référence.
+
 1. `prise-en-main-a-distance.md` (distanciel seulement)
 2. `mac.md` ou `windows.md`
 3. `dispositions.md`, section du cas retenu

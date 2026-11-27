@@ -8,6 +8,28 @@ Hermes Agent est un agent open source de Nous Research. Le logiciel est gratuit 
 
 Règle de base pour toute la journée : Hermes prépare, le client valide. Aucun mail, aucune relance, aucun devis ne part sans validation explicite du client.
 
+## Démarrage rapide (installation chez le client)
+
+Un assistant en terminal déroule l'installation pas à pas : vérifications, disposition, installation de Hermes, modèle, Telegram, démarrage automatique, mémoire du client, skills, vérification finale et rapport. Détail, reprise et dépannage : `02-installation/assistant-terminal.md`.
+
+Mac (Terminal) :
+
+```bash
+git clone https://github.com/tnemelclement/hermes-installation-client.git && cd hermes-installation-client && ./setup.sh
+```
+
+Windows (PowerShell, pas en administrateur) :
+
+```powershell
+git clone https://github.com/tnemelclement/hermes-installation-client.git; cd hermes-installation-client
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\setup.ps1
+```
+
+Le repo est privé : ne jamais se connecter à son compte GitHub chez le client. Utiliser une archive préparée la veille ou un jeton temporaire en lecture seule, à supprimer juste après (procédure dans `assistant-terminal.md`, section « Récupérer le repo chez le client »).
+
+Reprise après une coupure : `./setup.sh --reprendre` (Windows : `.\setup.ps1 -Reprendre`). Répétition sans rien installer : `./setup.sh --simulation` (Windows : `.\setup.ps1 -Simulation`).
+
 ## La journée en un coup d'oeil
 
 | Horaire | Étape | Livrable |
@@ -31,12 +53,12 @@ Détail minuté, variantes distanciel et présentiel : `deroule-journee.md`.
 1. J-7 : envoyer le mail `00-avant-la-journee/mail-preparation.txt` et la checklist client. Faire installer Jump Desktop Connect si la journée est à distance.
 2. J-1 : appel de 15 minutes avec la checklist J-1. Tester la connexion Jump Desktop.
 3. Jour J matin : dérouler `01-cadrage-questions/` dans l'ordre (questionnaire, grille, cahier des charges).
-4. Installation : suivre `02-installation/arbre-decision.md`, qui renvoie vers la bonne procédure.
+4. Installation : lancer l'assistant (`./setup.sh` ou `.\setup.ps1`, voir « Démarrage rapide »). Il suit `02-installation/arbre-decision.md` et les fiches qui en dépendent, qui restent la référence en cas de doute.
 5. Pause déjeuner : `03-preparation-skills/methode-pause.md` et partir des exemples de `skills-exemples/`.
 6. Après-midi : `04-configuration-metier/`, puis `05-restitution-formation/`.
 7. En cas de retard : `annexes/plan-b-retard.md`.
 
-Copier ce repo ou imprimer les fiches pour chaque client. Ne jamais écrire dans ce repo une clé d'API, un token Telegram, un mot de passe ou une donnée client. Les fiches remplies vont dans le dossier client, pas ici.
+Copier ce repo ou imprimer les fiches pour chaque client. Les skills préparées pour un client vont dans `clients/<nom>/skills/` sur sa machine : ce dossier est ignoré par git, comme l'état, le journal et les rapports de l'assistant. Ne jamais écrire dans ce repo une clé d'API, un token Telegram, un mot de passe ou une donnée client. Les fiches remplies vont dans le dossier client, pas ici.
 
 Ce qui n'est pas confirmé par la documentation officielle de Hermes ou de Jump Desktop est marqué « à vérifier ». Les sources sont listées dans `SOURCES.md`.
 
@@ -45,6 +67,8 @@ Ce qui n'est pas confirmé par la documentation officielle de Hermes ou de Jump 
 ```
 .
 ├── README.md
+├── setup.sh                  (assistant d'installation Mac et serveur Linux)
+├── setup.ps1                 (assistant d'installation Windows)
 ├── deroule-journee.md
 ├── SOURCES.md
 ├── 00-avant-la-journee/
@@ -59,6 +83,7 @@ Ce qui n'est pas confirmé par la documentation officielle de Hermes ou de Jump 
 │   └── cas-usage-par-metier.md
 ├── 02-installation/
 │   ├── arbre-decision.md
+│   ├── assistant-terminal.md
 │   ├── mac.md
 │   ├── windows.md
 │   ├── dispositions.md

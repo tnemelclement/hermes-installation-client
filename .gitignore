@@ -1,0 +1,16 @@
+# Fichiers locaux de l'assistant d'installation (jamais versionnés)
+.setup-state
+.setup-state-simulation
+.setup-state.tmp
+.setup-state-simulation.tmp
+.setup-tmp/
+.setup-sauvegardes/
+setup.log
+rapport-installation-*.md
+
+# Données des clients (skills personnalisées, fiches remplies) : jamais dans le repo
+clients/
+
+# Système
+.DS_Store
+Thumbs.db

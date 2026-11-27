@@ -35,9 +35,9 @@ Principe : on vise 2 à 4 cas d'usage qui marchent vraiment, pas 10 à moitié. 
 ## 11 h 00 - 12 h 30 : prise en main et installation
 
 - Objectif : Hermes installé, modèle configuré, Telegram relié.
-- Intervenant : en distanciel, se connecte avec Jump Desktop (`02-installation/prise-en-main-a-distance.md`). Suit `02-installation/arbre-decision.md`, puis `mac.md` ou `windows.md`, puis `dispositions.md` pour le cas retenu, puis `telegram.md`, puis `verification.md`.
+- Intervenant : en distanciel, se connecte avec Jump Desktop (`02-installation/prise-en-main-a-distance.md`). Récupère le repo sur la machine du client et lance l'assistant : `./setup.sh` sur Mac, `.\setup.ps1` sur Windows (`02-installation/assistant-terminal.md`). Le matin : étapes 1 à 6 (vérifications, disposition, installation, modèle, Telegram, démarrage automatique), puis passer les étapes 7 et 8 (touche p) et faire l'étape 9 (vérification). Les étapes 7 et 8 (mémoire, skills) se font à 13 h 45. En cas de doute, les fiches font foi : `arbre-decision.md`, `mac.md` ou `windows.md`, `dispositions.md`, `telegram.md`, `verification.md`.
 - Client : reste devant l'écran, saisit lui-même les mots de passe, la clé d'API et le token Telegram quand on lui demande. Crée le bot Telegram sur son téléphone avec l'intervenant.
-- Livrable : `verification.md` entièrement coché (Hermes répond sur l'ordinateur et sur Telegram, la passerelle redémarre seule).
+- Livrable : `verification.md` entièrement coché (Hermes répond sur l'ordinateur et sur Telegram, la passerelle redémarre seule). Le rapport `rapport-installation-<date>.md` produit par l'assistant est joint au PV.
 - Tampon : 15 min inclus. Si l'installation dépasse 12 h 30, raccourcir la pause de l'intervenant, pas celle du client.
 
 ## 12 h 30 - 13 h 45 : déjeuner et préparation des skills
@@ -51,7 +51,7 @@ Principe : on vise 2 à 4 cas d'usage qui marchent vraiment, pas 10 à moitié. 
 ## 13 h 45 - 15 h 20 : configuration métier
 
 - Objectif : Hermes fait les tâches du client sur ses vraies données, avec les garde-fous.
-- Intervenant : suit `04-configuration-metier/` dans l'ordre : installer les skills, connecter les comptes, renseigner la mémoire et le profil, créer 1 ou 2 tâches planifiées, régler les garde-fous, tester sur des cas réels.
+- Intervenant : relance l'assistant à l'étape 7 (`./setup.sh --etape 7`, Windows `.\setup.ps1 -Etape 7`) pour la mémoire, les garde-fous et les skills préparées dans `clients/<nom>/skills/`. Suit `04-configuration-metier/` dans l'ordre : installer les skills, connecter les comptes, renseigner la mémoire et le profil, créer 1 ou 2 tâches planifiées, régler les garde-fous, tester sur des cas réels.
 - Client : se connecte lui-même à ses comptes (OAuth, mots de passe d'application), valide le ton des brouillons, corrige les règles métier.
 - Livrable : chaque cas d'usage retenu testé au moins une fois sur une donnée réelle, résultat validé par le client.
 - Tampon : 15 min inclus.
